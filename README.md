@@ -22,7 +22,7 @@
       <!-- colocar o chocomint andando depois -->
       <img src="https://media.tenor.com/2roX3uxz_68AAAAM/cat-computer.gif" width="180" alt="Retro Gif" />
       <br />
-      <sub><i>★ placeholder ★</i></sub>
+      <sub><i>★ real photo of me ★</i></sub>
     </td>
     <td width="65%">
   <h3 align="center">
@@ -84,7 +84,7 @@
 </h3>
 
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
+  <a href="https://github.com/flavorlesstree/github-profile-trophy">
     <img src="https://github-profile-trophy.vercel.app/?username=flavorlesstree&theme=tokyonight&column=7&no-bg=true" alt="trophy" />
   </a>
 </div>
