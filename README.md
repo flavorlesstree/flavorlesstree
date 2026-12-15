@@ -3,12 +3,12 @@
   <!-- Banner (fazer) -->
   <!-- <img src="./assets/neopolitan-banner.gif" width="100%" alt="Neopolitan Banner" /> -->
 
-  <!-- Título animado estilo máquina de escrever nas cores Morango & Baunilha -->
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&duration=2000&pause=1000&color=FFAAE2&center=true&vCenter=true&width=500&lines=welcome+to+my+corner!;cs+student+%40+ufpi+%3C3;game+%E2%98%86+web+%E2%98%86+software" alt="Typing SVG" /></a>
+  <!--maquina de escrever -->
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&duration=2000&pause=1000&color=FFAAE2&center=true&vCenter=true&width=500&lines=welcome+to+my+corner!;19yo+%E2%80%A2+brazilian+dev+%3C3;game+%E2%98%86+web+%E2%98%86+software" alt="Typing SVG" /></a>
 
   <p>
     <img src="https://img.shields.io/badge/they%2Fthem-ffaae2?style=for-the-badge" alt="Pronouns" />
-    <img src="https://img.shields.io/badge/CS_%40_UFPI-FFF5D5?style=for-the-badge" alt="UFPI" />
+    <img src="https://img.shields.io/badge/brazil_%E2%80%A2_UTC--3-FFF5D5?style=for-the-badge" alt="Location" />
     <img src="https://img.shields.io/badge/indie_dev-4f2c0e?style=for-the-badge" alt="Indie Dev" />
   </p>
 
@@ -32,7 +32,7 @@
       </h3>
       <p>
         ⋆˚࿔ hi! i'm <strong>Dusty Lune</strong>, a 19 year old currently doing Computer Science at <b>UFPI</b>, with a technical degree in IT from <b>IFPI</b>.
-        i am interested at working at back-end systems, game dev, creative web.
+        i am interested in working with back-end systems, game dev, and creative web.
         ⋆˚࿔
       </p>
       <ul>
@@ -69,11 +69,12 @@
 
 <div align="center">
   <!-- coisas q sou bom -->
-  <img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode&theme=dark" alt="Tech Stack" />
-  <br /><br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=flavorlesstree&layout=compact&bg_color=2B1B17&title_color=FFAAE2&text_color=FFF5D5&border_color=4f2c0e" alt="Top Languages" /> </br></br>
   <!-- linguas q mais uso -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=flavorlesstree&layout=compact&bg_color=2B1B17&title_color=FFAAE2&text_color=FFF5D5&border_color=4f2c0e" alt="Top Languages" />
+    <img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode&theme=dark" alt="Tech Stack" />
 </div>
+
+
 
 ---
 
