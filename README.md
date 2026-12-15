@@ -40,6 +40,7 @@
         <li><strong>·˚ ༘ spoken languages:</strong> Portuguese (Native), English (C1), Spanish (C1)</li>
         <li><strong>✩°｡ exploring next:</strong> C++, C#, .NET, React, Tailwind, GML</li>
         <li><strong>✎ᝰ offline:</strong> digital art, writing, retro tech & indie games</li>
+      </br>
       </ul>
     </td>
   </tr>
